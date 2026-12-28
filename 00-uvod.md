@@ -40,7 +40,7 @@ Každá jednotka obsahuje doslovné znenie ustanovenia, prípadné poznámky pod
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a nebolo ručne upravované; odkazy v tvare [1], [2a] a pod. sú poznámky pod čiarou zo zdroja. Výklad vychádza zo samotného textu zákona a jeho vnútornej systematiky, bez využitia komerčných právnych databáz. **Judikatúra nie je súčasťou tejto verzie.** Iné predpisy sa uvádzajú len tak, ako ich uvádza zákon alebo jeho poznámky pod čiarou. Ak text zákona obsahuje vnútorné odkazy, ktoré nezodpovedajú platnému členeniu (napríklad odkaz na § 3 ods. 3 v § 73a a § 76 alebo na § 91 ods. 2 písm. d) v § 11 a § 14), komentár na to pri príslušnom ustanovení upozorňuje.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a nebolo ručne upravované; odkazy v tvare [1], [2a] a pod. sú poznámky pod čiarou zo zdroja. Výklad vychádza zo samotného textu zákona a jeho vnútornej systematiky, bez využitia komerčných právnych databáz. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Iné predpisy sa uvádzajú len tak, ako ich uvádza zákon alebo jeho poznámky pod čiarou. Ak text zákona obsahuje vnútorné odkazy, ktoré nezodpovedajú platnému členeniu (napríklad odkaz na § 3 ods. 3 v § 73a a § 76 alebo na § 91 ods. 2 písm. d) v § 11 a § 14), komentár na to pri príslušnom ustanovení upozorňuje.
 
 ## Licencia a výhrada
 

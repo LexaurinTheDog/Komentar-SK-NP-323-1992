@@ -102,6 +102,12 @@ Prechodné ustanovenie k úpravám účinným od 1. decembra 2019 obsahuje dve p
 
 Odsek 2 umožňuje ministrovi podať správnu žalobu podľa § 93 ods. 3 tretej vety po doručení rozhodnutia, ktorým sa disciplinárne konanie končí, vydaného po 30. novembri 2019. Platné znenie § 93 však už odsek 3 neobsahuje, keďže disciplinárne konanie proti notárom sa teraz spravuje osobitným predpisom (§ 93 ods. 2). Odsek 2 sa preto vzťahuje len na rozhodnutia vydané v režime vtedajšej úpravy.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Asan/10/2020](https://obcan.justice.sk/content/public/item/556d9648-8daf-42a0-aa07-ea27dcf915ae) — 1. 7. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Asan-10-2020.md)
+  > „Podľa § 100f zákona č. 323/1992 Zb. zakotvujúceho úpravu prechodných ustanovení k úpravám účinným od 1. decembra 2019, má minister spravodlivosti toto oprávnenie voči doručenému rozhodnutiu, ktorým sa disciplinárne konanie končí, ktoré bolo vydané po 30. novembri 2019. Uvedená zmena právnej úpravy tak reflektuje na námietky sťažovateľa, rovnako presne však určuje časový rámec, kedy ministrovi spravodlivosti uvedené oprávnenie prislúcha.“
+  *Poznámka:* Ide o oprávnenie ministra podať správnu žalobu podľa vtedajšieho § 93 ods. 3; aktuálne znenie § 93 už odsek 3 neobsahuje a disciplinárne konanie proti notárom upravuje osobitný predpis.
+
 ### § 100g — Prechodné ustanovenie k úpravám účinným od 1. mája 2021
 
 **Znenie predpisu:**

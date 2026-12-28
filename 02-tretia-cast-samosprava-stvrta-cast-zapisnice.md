@@ -56,6 +56,12 @@ Odseky 6 až 9 upravujú financovanie (členské príspevky, dary, iné príjmy)
 
 Odseky 10 a 11 upravujú spracúvanie osobných údajov komorou v nevyhnutnom rozsahu vrátane kopírovania a skenovania úradných dokladov bez súhlasu dotknutej osoby. Odsek 12 ukladá komore refundovať ministerstvu časť nákladov na prevádzku informačného systému obchodného registra podľa počtu registrácií, čo súvisí s činnosťou notárov ako registrátorov (§ 3 ods. 1 písm. f).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Asan/35/2019](https://www.nsud.sk/data/att/c09/517536.c84379.pdf) — 10. 12. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Asan-35-2019.md)
+  > „Disciplinárna komisia nie je orgánom verejnej správy s právnou subjektivitou, ale pôsobí v rámci Notárskej komory Slovenskej republiky, ktorá je orgánom záujmovej samosprávy v zmysle § 4 písm. c/ SSP. Notárska komora Slovenskej republiky je orgán záujmovej samosprávy zriadený priamo zákonom, a to podľa ust. § 29 ods. 1 zákona SNR č. 323/1992 Zb. o notároch a notárskej činnosti (Notársky poriadok).“
+  *Poznámka:* Rozhodnutie sa týka disciplinárnej komisie komory v období pred tým, ako disciplinárne konanie proti notárom prešlo podľa osobitného predpisu na Najvyšší správny súd SR.
+
 ### § 30 — Konferencia notárov
 
 **Znenie predpisu:**
@@ -463,6 +469,12 @@ Kľúčovou náležitosťou je údaj o prečítaní a schválení (písm. h): z�
 Odsek 2 upravuje zastúpenie na základe plnomocenstva: pravosť podpisu splnomocniteľa musí byť úradne osvedčená, s výnimkou splnomocnenia advokáta; plnomocenstvo je prílohou zápisnice (§ 44 ods. 3). Odsek 3 vylučuje požiadavku osvedčenia pravosti podpisu účastníka, ak bol úkon spísaný formou notárskej zápisnice a totožnosť bola zistená podľa § 48 — zápisnica tak plní funkciu legalizácie a pre iné orgány nie je potrebné dodatočné overovanie podpisu.
 
 Príklad: Spoločnosť s ručením obmedzeným uzatvára zmluvu formou notárskej zápisnice prostredníctvom konateľa. Notár v zápisnici uvedie, že existenciu spoločnosti a oprávnenie konateľa overil z výpisu z obchodného registra; konateľ pripojí len svoj podpis.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7ECdo/137/2013](https://www.nsud.sk/data/att/b56/629877.816b39.pdf) — 18. 12. 2013, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7ECdo-137-2013.md)
+  > „Ak oprávnený v návrhu na vykonanie exekúcie označí za exekučný titul notársku zápisnicu, neznamená to, že by exekučný súd nebol povinný skúmať, či na jej podklade možno vykonať exekúciu (porovnaj obdobne R 58/1997). V prípade notárskej zápisnice formálna stránka jej vykonateľnosti spočíva v dodržaní formy notárskej zápisnice upravenej v § 47 zákona č. 323/1992 Zb. o notároch a notárskej činnosti (Notársky poriadok) v znení neskorších predpisov. Materiálna stránka je predpísaná v ustanovení § 41 ods. 2 Exekučným poriadkom, podľa ktorého nevyhnutnými náležitosťami notárskej zápisnice ako exekučného titulu je (o.i.) súhlas povinnej osoby s vykonateľnosťou.“
+  *Poznámka:* Rozhodnutie vychádza z Exekučného poriadku v znení pred rekodifikáciou účinnou od 1. apríla 2017; odkaz na § 41 ods. 2 zodpovedá vtedajšiemu zneniu.
 
 ### § 48
 

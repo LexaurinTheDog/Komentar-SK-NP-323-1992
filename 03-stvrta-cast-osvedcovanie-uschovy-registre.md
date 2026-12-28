@@ -148,6 +148,11 @@ Podľa odseku 2 zápisnicu podpisuje okrem notára aj predseda zasadania, prípa
 
 Príklad: Na valnom zhromaždení akciovej spoločnosti, ktoré rozhoduje o zmene stanov, akcionár vznesie protest proti spôsobu sčítania hlasov. Notár do zápisnice zaznamená obsah protestu aj výsledok hlasovania, pretože ide o skutočnosti dôležité na posúdenie riadneho postupu rokovania.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Sžk/21/2019](https://obcan.justice.sk/content/public/item/4f2b4fb6-32a1-47de-a21e-121719139508) — 29. 9. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sžk-21-2019.md)
+  > „Notárska zápisnica o osvedčení priebehu zhromaždenia má obsahovať miesto a čas zasadania, prijaté uznesenia a všetko podstatné, čo sa za prítomnosti notára na zasadaní udialo a bolo prednesené, ak je to dôležité na posúdenie riadneho postupu rokovania … Úlohou notára nie je hodnotiť zákonnosť postupu zhromaždenia vlastníkov poľovných pozemkov či prijatých rozhodnutí, ale zachytiť autentický priebeh zhromaždenia. Takáto notárska zápisnica, hoci by konštatovala prítomnosť vlastníkov nadpolovičnej väčšiny poľovných pozemkov, preto nie je dôkazom, z ktorého by správny orgán bol povinný pri evidencii zmluvy vychádzať.“
+
 ### § 62 — Osvedčenie o tom, že je niekto nažive
 
 **Znenie predpisu:**
@@ -195,6 +200,11 @@ Odsek 2 určuje obsah zápisnice: presný opis deja, ktorý sa uskutočnil v pr�
 Ustanovenie dáva notárskemu osvedčovaniu flexibilitu: umožňuje zachytiť rôznorodé skutočnosti, ktoré môžu byť dôkazom v budúcom konaní (napríklad stav veci pri jej odovzdaní, obsah elektronickej komunikácie zobrazenej na zariadení, priebeh súťaže). Zápisnica je verejnou listinou (§ 3 ods. 4), čo jej dáva zvýšenú dôkaznú silu.
 
 Príklad: Organizátor spotrebiteľskej súťaže požiada notára o osvedčenie priebehu žrebovania výhercov. Notár spíše zápisnicu, v ktorej opíše spôsob žrebovania, vylosované čísla a prítomné osoby.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžk/15/2017](https://obcan.justice.sk/content/public/item/2d85dc45-60c1-4a53-9855-779df09691d5) — 21. 3. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžk-15-2017.md)
+  > „V prvom rade kasačný súd konštatuje, že notár v notárskej zápisnici podľa § 64 zákona č. 323/1992 Zb. osvedčuje skutočnosť, ktorú bol schopný vnímať svojimi zmyslami, teda osvedčuje opis deja, ktorý sa uskutočnil v jeho prítomnosti. Notár nevykonáva právne hodnotenie a nepotvrdzuje súlad zaznamenaného skutkového stavu so zákonom. V žiadnom prípade nemožno takto spísanú notársku zápisnicu chápať ako osvedčenie, že daný dej sa aj uskutočnil v súlade so zákonom, teda že boli splnené všetky podmienky, ktoré právne predpisy na daný dej vyžadujú. Notár nevstupuje do daného deja, neposkytuje právne rady a ani neusmerňuje priebeh deja.“
 
 #### ŠTVRTÝ DIEL — Konanie vo veciach úschov
 
@@ -249,6 +259,11 @@ Podľa odseku 4 sa spisuje zápisnica o úschove so zložiteľom; s príjemcom l
 Odsek 6 obsahuje dve ochranné pravidlá. Počas úschovy smie notár nakladať s predmetom úschovy len spôsobom zabezpečujúcim splnenie jej účelu. Zároveň nie je oprávnený z predmetu úschovy uspokojiť nároky tretích osôb podľa osobitných predpisov (poznámka uvádza Exekučný poriadok a zákon o konkurze a reštrukturalizácii). Úschova tak plní funkciu, pre ktorú bola zriadená, a nie je podkladom pre uspokojenie iných nárokov.
 
 Príklad: Kupujúci zloží kúpnu cenu do notárskej úschovy s tým, že notár ju vydá predávajúcemu po povolení vkladu vlastníckeho práva do katastra. Notár nesmie peniaze použiť inak ani ich vydať veriteľovi predávajúceho, kým nie je splnená dohodnutá podmienka.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Sžsk/129/2020](https://www.nssud.sk/rozhodovacia-cinnost/) — 23. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Sžsk-129-2020.md)
+  > „Podľa § 65 ods. 6 Not. por. notár nie je oprávnený z predmetu úschovy uspokojiť nároky tretích osôb vyplývajúce z osobitných predpisov, napríklad z Exekučného poriadku. Napriek krkolomnej formulácii tohto ustanovenia možno aj s ohľadom na dôvodovú správu k zákonu č. 267/2015 Z. z., ktorým bolo toto ustanovenie do Notárskeho poriadku vložené (Národná rada Slovenskej republiky, VI. volebné obdobie, tlač 1558), dospieť k záveru, že toto ustanovenie vylučuje peniaze, ktoré sú predmetom notárskej úschovy, z exekúcie, a to bez ohľadu na podobu, ktorú úschova má. Keďže podľa § 68 ods. 1 písm. g) Not. por. musia byť peniaze, ktoré sa skladajú do úschovy, poukázané vždy na účet notára v banke, musí sa § 65 ods. 6 Not. por. nevyhnutne vykladať tak, že exekúcii nepodlieha ani pohľadávka z účtu notára, ktorá vznikla vkladom alebo poukázaním peňazí, ktoré sú predmetom úschovy.“
 
 ### § 66 — Úschova závetu
 
