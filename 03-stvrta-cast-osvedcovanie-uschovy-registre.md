@@ -208,6 +208,10 @@ Príklad: Organizátor spotrebiteľskej súťaže požiada notára o osvedčenie
 
 #### ŠTVRTÝ DIEL — Konanie vo veciach úschov
 
+**Čo osvedčovala zápisnica o inej skutočnosti.** Po odmietnutí osvedčiť priebeh valného zhromaždenia bola notárka požiadaná o osvedčenie inej skutočnosti. Trestný súd využil obsah zápisnice a jej príloh na zistenie priebehu stretnutia vrátane oznámených výhrad. Z takého osvedčenia nevyvodil, že sa konalo valné zhromaždenie spôsobilé zvoliť predstavenstvo.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 17. 2. 2015, [2T/23/2012](https://obcan.justice.sk/content/public/item/b2bbc902-45d9-4683-9e07-3ab46d83bdda), ECLI:SK:SSPK:2015:9512100097.2.*
+
 ### § 65
 
 **Znenie predpisu:**
