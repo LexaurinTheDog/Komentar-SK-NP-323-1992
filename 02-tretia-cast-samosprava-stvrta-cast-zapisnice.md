@@ -254,6 +254,10 @@ Odseky 5 a 6 upravujú spracúvanie osobných údajov klientov a iných osôb v 
 
 Príklad: Účastníci žiadajú spísať zápisnicu o kúpnej zmluve, z ktorej je zrejmé, že predávajúcim je obec, ktorá podľa obsahu listiny nedodržala zákonom vyžadovaný postup schválenia prevodu. Ak je rozpor zjavný, notár úkon odmietne a na požiadanie vydá písomné potvrdenie o dôvodoch.
 
+**Odmietnutie osvedčenia ako dôkaz vedomosti účastníkov.** Pri hodnotení udalostí z apríla 2009 súd vychádzal z dobového znenia odseku 1. Po predložení potvrdenia o mimoriadnom dovolaní s návrhom na odklad vykonateľnosti poverenia notárka odmietla osvedčiť priebeh valného zhromaždenia. Jej reakciu súd hodnotil spolu s opakovanými námietkami účastníka pri skúmaní, čo obžalovaní vedeli o prekážkach konania zhromaždenia.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 17. 2. 2015, [2T/23/2012](https://obcan.justice.sk/content/public/item/b2bbc902-45d9-4683-9e07-3ab46d83bdda), ECLI:SK:SSPK:2015:9512100097.2.*
+
 ### § 37
 
 **Znenie predpisu:**
